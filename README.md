@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="media/banner.jpg" alt="Vantage, cover image: the name as a neon sign" width="100%">
+</p>
+
 <h1 align="center">Vantage</h1>
 
 <p align="center">
@@ -65,6 +69,16 @@ rarely "who is on my network" and usually "who *was*".
 you can send to someone who does not have the app.
 
 **Wake-on-LAN.** Works on any router, no login required.
+
+<p align="center">
+  <img src="media/01-live-map.jpg" alt="Vantage’s live map: the home network’s devices as nodes around the router, with the device list on the left" width="49%">
+  <img src="media/02-device-detail-risk.jpg" alt="The device panel for a doorbell camera: risk score and the risks explained" width="49%">
+</p>
+
+<p align="center">
+  <img src="media/03-device-detail-presence-ports.jpg" alt="The device panel with presence over time, response times and open ports" width="49%">
+  <img src="media/04-alerts.jpg" alt="The activity list: alerts about new devices and newly opened ports" width="49%">
+</p>
 
 ## Design decisions
 
